@@ -1,0 +1,12 @@
+# 리뷰 실행 산출물 (실행 시 생성, 커밋 대상 아님)
+_workspace/*
+!_workspace/.gitkeep
+
+# Maven
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.DS_Store
